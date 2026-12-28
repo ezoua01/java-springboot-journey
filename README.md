@@ -1,2 +1,2 @@
 # java-springboot-journey
-mon parcours pour devenuir developpeur java springboot
+mon parcours pour devenuir developpeur java springboot pro
